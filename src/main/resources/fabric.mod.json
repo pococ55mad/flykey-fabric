@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "lighting",
+  "version": "1.0.0",
+  "name": "Lighting",
+  "description": "Summon lightning on nearest entity using /li",
+  "authors": ["Vlim"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.vlim.lighting.LightingClient"
+    ]
+  },
+  "depends": {
+    "minecraft": "1.20.1",
+    "fabricloader": ">=0.14.21",
+    "fabric-api": "*"
+  }
+}
